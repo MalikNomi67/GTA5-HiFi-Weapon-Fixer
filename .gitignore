@@ -1,0 +1,63 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rtifacts/
+publish/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / ReSharper
+.idea/
+_ReSharper*/
+*.DotSettings.user
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.old
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Archives and generated packages
+*.7z
+*.rar
+*.zip
+*.msi
+*.exe
+
+# Local application data
+appsettings.Local.json
+*.local.json
+
+# Certificates and signing keys
+*.pfx
+*.p12
+*.snk
+
+# Secrets
+.env
+.env.*
+secrets.json
+
+# User-specific output
+output/
+generated/
+unpacked_dlc_source/
+
+# Test results
+TestResults/
+*.trx
