@@ -1,16 +1,15 @@
-## GTA5 HiFi Weapon Fixer
+# GTA5 HiFi Weapon Fixer
 
-Advanced GTA V & FiveM Weapon Resource Utility
-Developed by Malik Nomi - HiFi GAMING STAR
+**Advanced GTA V & FiveM Weapon Resource Utility**  
+Developed by **HiFi GAMING STAR**
 
 GTA5 HiFi Weapon Fixer is a Windows desktop application designed to inspect, repair, process, and prepare custom weapon resources for FiveM servers and GTA V Story Mode DLC workflows.
 
 The application provides two dedicated processing modes in one interface, helping users handle weapon metadata, resource configuration, generated snippets, and output packaging through a guided workflow.
 
-Features:
+## Features
 
 ### FiveM Server Mode
-
 - Inspect custom weapon resource folders.
 - Detect weapon metadata and related files.
 - Review weapon identifiers, display names, hashes, groups, and wheel slots.
@@ -24,7 +23,6 @@ Features:
 - Export processed resource files to a selected output directory.
 
 ### GTA V Story Mode (DLC)
-
 - Prepare custom weapon resources for a Story Mode DLC structure.
 - Generate `content.xml` and `setup2.xml`.
 - Generate a `dlclist.xml` entry for the created DLC pack.
@@ -35,7 +33,6 @@ Features:
 - Generate a Menyoo weapon reference guide.
 
 ### General Application Features
-
 - Separate FiveM and Story Mode workflows.
 - Weapon inspection and metadata overview.
 - Editable custom weapon display names.
@@ -46,18 +43,20 @@ Features:
 - Copy generated commands and configuration snippets.
 - Export logs for troubleshooting.
 
-## Installation:
+## Installation
 
 1. Open the official GitHub Releases page:  
-   `https://github.com/MalikNomi67/GTA5-HiFi-Weapon-Fixer/releases`
+   `https://github.com/[GITHUB_USERNAME]/GTA5-HiFi-Weapon-Fixer/releases`
 2. Download the latest Windows installer.
 3. Run the downloaded setup file.
 4. Follow the installation wizard.
 5. Launch GTA5 HiFi Weapon Fixer from the installed application shortcut.
 
+Replace `[GITHUB_USERNAME]` with the actual GitHub username before publishing.
+
 The exact supported Windows version, .NET runtime requirements, installer filename, and installation options must be confirmed against the final compiled release.
 
-### Basic Usage
+## Basic Usage
 
 1. Launch GTA5 HiFi Weapon Fixer.
 2. Select the target workflow: FiveM Server Mode or GTA V Story Mode (DLC).
@@ -70,19 +69,19 @@ The exact supported Windows version, .NET runtime requirements, installer filena
 
 Always keep a backup of your original weapon resource before processing it.
 
-### FiveM Output
+## FiveM Output
 
 Depending on the selected options and detected files, the application may generate or update resource files and provide weapon name registration scripts, weapon command scripts, `ox_inventory` snippets, `qb-core` snippets, updated resource manifest files, and processed metadata files.
 
 Review generated snippets and adapt them to your server's existing framework and resource structure before using them.
 
-### Story Mode Output
+## Story Mode Output
 
 Depending on the selected options, the application may generate a DLC pack directory structure, `content.xml`, `setup2.xml`, `dlclist_entry.txt`, `INSTALL_STORY_MODE.txt`, an optional RPF7 archive, optional GXT2 display-name data, and optional unpacked DLC source files.
 
 Follow the generated installation guide and back up relevant game files before making changes.
 
-### Important Technical Notes
+## Important Technical Notes
 
 - RPF7 archive generation has format-specific limitations.
 - The current RPF7 builder uses OPEN encryption.
@@ -91,18 +90,18 @@ Follow the generated installation guide and back up relevant game files before m
 - Generated output depends on the structure and validity of the supplied input resource.
 - Compatibility with individual game versions, mods, frameworks, and third-party tools is not guaranteed.
 
-### Requirements
+## Requirements
 
 This is a Windows desktop application. Exact supported Windows versions and runtime requirements must be confirmed against the final compiled release. Check the release notes for verified requirements.
 
-### Releases and Downloads
+## Releases and Downloads
 
 Download the latest installer from:  
-`https://github.com/MalikNomi67/GTA5-HiFi-Weapon-Fixer/releases`
+`https://github.com/[GITHUB_USERNAME]/GTA5-HiFi-Weapon-Fixer/releases`
 
 For safety, download release files only from the official repository.
 
-### Support and Bug Reports
+## Support and Bug Reports
 
 1. Check the documentation.
 2. Review the generated processing logs.
@@ -119,7 +118,7 @@ Grand Theft Auto, GTA V, FiveM, and other referenced names and trademarks belong
 
 Users are responsible for ensuring that their use of this software and generated files complies with applicable game terms, platform rules, and third-party licenses.
 
-### License
+## License
 
 This repository is distributed under the terms described in [LICENSE](LICENSE).
 
@@ -127,6 +126,5 @@ Unless explicitly stated otherwise, all rights are reserved. Public access to th
 
 ---
 
-### Developed by Malik Nomi - HiFi GAMING STAR
-
-YouTube: https://www.youtube.com/@hifigamingstar?sub_confirmation=1
+**Developed by HiFi GAMING STAR**  
+YouTube: https://www.youtube.com/@hifigamingstar
